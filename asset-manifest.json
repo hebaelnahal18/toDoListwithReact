@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/toDoListwithReact/static/css/main.0bd13aa1.css",
+    "main.js": "/toDoListwithReact/static/js/main.85715151.js",
+    "static/js/453.f1196227.chunk.js": "/toDoListwithReact/static/js/453.f1196227.chunk.js",
+    "static/media/WorkSans-Black.ttf": "/toDoListwithReact/static/media/WorkSans-Black.15f077de5da67635c9e7.ttf",
+    "static/media/WorkSans-Bold.ttf": "/toDoListwithReact/static/media/WorkSans-Bold.9f5321e9c73f7117a00d.ttf",
+    "static/media/logo.svg": "/toDoListwithReact/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/toDoListwithReact/index.html",
+    "main.0bd13aa1.css.map": "/toDoListwithReact/static/css/main.0bd13aa1.css.map",
+    "main.85715151.js.map": "/toDoListwithReact/static/js/main.85715151.js.map",
+    "453.f1196227.chunk.js.map": "/toDoListwithReact/static/js/453.f1196227.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0bd13aa1.css",
+    "static/js/main.85715151.js"
+  ]
+}
